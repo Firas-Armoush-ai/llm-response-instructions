@@ -9,8 +9,7 @@ Instructions and prompts for getting concise, accurate and honest answers from C
 | Folder | What it holds |
 |---|---|
 | [personal-instructions](personal-instructions/) | Standing instructions you save once in your settings, so they apply to your chats. Includes setup steps for Claude and ChatGPT. |
-
-Ready-made prompts for specific tasks will be added later in their own folder.
+| [prompts/visual-id-brand-style](prompts/visual-id-brand-style/) | A brand style (colours, type, corners, shadows, motion) to give an assistant before it designs something. |
 
 ## Quick start
 
